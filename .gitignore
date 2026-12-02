@@ -1,0 +1,13 @@
+# Archivos del sistema y de los editores
+.directory
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
+
+# Datos privados
+.env
+*.key
+*.pem
